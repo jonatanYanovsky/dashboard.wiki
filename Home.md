@@ -31,5 +31,8 @@ Welcome to the dashboard wiki!
 6. export FLASK_APP=$HOME/dashboard/server.py
 
 ### To start server:
-* open up the basic.htm file in firefox through the "files" program
 * type in terminal: flask run
+* Then wait for this to spit out two lines:
+1. Serving Flask app "server"
+2. Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+* Then open up the basic.htm file in firefox through the "files" program. Refresh page as needed
