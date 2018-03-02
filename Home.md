@@ -14,7 +14,8 @@ Welcome to the dashboard wiki!
 * python, python3, python-dev, python3-dev
 * [other pip installs based on what is imported in the .py files]
 
-### Setting up part 1. Run the two commands here, leave password/username/filename blank (just press enter when prompted):
+### Setting up part 1:
+* When running the two commands here, leave password/username/filename blank (just press enter when prompted)
 1. ssh-keygen -t rsa
 2. cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 
