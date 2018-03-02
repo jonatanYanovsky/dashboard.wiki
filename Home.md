@@ -10,13 +10,13 @@ Welcome to the dashboard wiki!
 7. git checkout devel
 8. pip install .
 
-### Setting up part 1. Run the two commands here, leave password/username/filename blank (just press enter when prompted):
-1. ssh-keygen -t rsa
-2. cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
-
 ### Some warnings / dependencies. Make sure to have the following installed
 * python, python3, python-dev, python3-dev
 * [other pip installs based on what is imported in the .py files]
+
+### Setting up part 1. Run the two commands here, leave password/username/filename blank (just press enter when prompted):
+1. ssh-keygen -t rsa
+2. cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 
 ### Setting up part 2. environment:
 * go to home dir, or type: cd $HOME
@@ -29,5 +29,6 @@ Welcome to the dashboard wiki!
 5. export RP_ENABLE_OLD_DEFINES=True
 6. export FLASK_APP=$HOME/dashboard/server.py
 
-### To start server, open up the basic.htm file in firefox and type in terminal:
-* flask run
+### To start server:
+* open up the basic.htm file in firefox through the "files" program
+* type in terminal: flask run
