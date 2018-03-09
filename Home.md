@@ -31,7 +31,7 @@ Welcome to the dashboard wiki!
 6. export FLASK_APP=$HOME/dashboard/server.py
 
 ### To start server:
-* type in terminal: flask run
+* type in terminal **at the "dashboard" directory**: flask run
 * Then wait for this to spit out two lines:
 1. Serving Flask app "server"
 2. Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
