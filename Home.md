@@ -35,4 +35,4 @@ Welcome to the dashboard wiki!
 * Then wait for this to spit out two lines:
 1. Serving Flask app "server"
 2. Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
-* Then open up the index.html file in firefox through the "files" program. Refresh page as needed
+* This will then open up a new tab in your browser showing the dashboard index page.
