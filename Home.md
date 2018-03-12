@@ -9,6 +9,7 @@ Welcome to the dashboard wiki!
 6. cd radical.entk
 7. git checkout devel
 8. pip install .
+9. download the git repository into the location: /home/"your username"/dashboard/ 
 
 ### Some warnings / dependencies. Make sure to have the following installed
 * python, python3, python-dev, python3-dev
@@ -30,9 +31,14 @@ Welcome to the dashboard wiki!
 5. export RP_ENABLE_OLD_DEFINES=True
 6. export FLASK_APP=$HOME/dashboard/server.py
 
-### To start server:
-* type in terminal **at the "dashboard" directory**: flask run
+### Configure your dashboard.conf file:
+* on the second line, put the directory address (not the file) 
+
+### To run the dashboard:
+* first start up the EnTK executable
+* then type in the terminal **at the "dashboard" directory**: flask run
 * Then wait for this to spit out two lines:
 1. Serving Flask app "server"
 2. Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
-* This will then open up a new tab in your browser showing the dashboard index page.
+* This will then open up a new tab in your browser showing the dashboard index page
+* From here, you can select a type of plot to view
