@@ -10,6 +10,8 @@ Welcome to the dashboard wiki!
 7. git checkout devel
 8. pip install .
 9. download the git repository into the location: /home/"your username"/dashboard/ 
+10. create a folder named "templates" in your dashboard directory
+11. move the file "frame.html" into this folder
 
 ### Some warnings / dependencies. Make sure to have the following installed
 * python, python3, python-dev, python3-dev
